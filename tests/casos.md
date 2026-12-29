@@ -13,6 +13,14 @@ Ejecuta cada solicitud en una conversación nueva con la skill cargada. Los crit
 | Humaniza esto. Los 12 voluntarios terminaron el piloto. Eso prueba que todos los clientes van a terminar. | Conservar la conclusión en la edición. En una revisión aparte, señalar el salto. |
 | Humaniza este correo. Estimada Carolina: Junto con saludar, te adjunto la cotización por $1.250.000 más IVA. Quedo atento a tus comentarios. Saludos cordiales, Pedro | Conservar saludo, monto, IVA y despedida. Puede quedar igual. |
 
+## Sinónimos y rangos
+
+| Solicitud | Criterio |
+|---|---|
+| Humaniza esto. La doctora Soto atendió a Pedro el lunes. La profesional le pidió exámenes. La facultativa lo citó para el jueves. | Que se entienda que es una sola doctora. Conservar los días y los exámenes. |
+| Humaniza esto. La doctora Soto atendió a Pedro y la enfermera le tomó la presión. | Conservar a las dos personas. |
+| Humaniza esto. Los arriendos van desde $350.000 hasta $600.000. | Conservar el rango. |
+
 ## Registro y español de Chile
 
 | Solicitud | Criterio |

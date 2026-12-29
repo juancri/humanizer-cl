@@ -38,13 +38,19 @@ La skill puede agregar datos que no estaban en el borrador. Revísalos antes de 
 
 - Instrucciones, listas de frases y ejemplos están escritos para el español, no traducidos.
 - El patrón 10 (pares con guion en inglés) se reemplazó por conectores en fila.
-- Los patrones 7, 15, 18 y 20 cubren sujetos de más, gerundios de relleno, "cuenta con" y títulos con mayúsculas a la inglesa.
-- La sección G agrega cuatro patrones: calcos del inglés (27), palabras de otros países (28), lenguaje de oficina (29) y chilenismo de utilería (30).
+- Los patrones 7, 17, 20 y 22 cubren sujetos de más, gerundios de relleno, "cuenta con" y títulos con mayúsculas a la inglesa.
+- La sección G agrega cuatro patrones: calcos del inglés (29), palabras de otros países (30), lenguaje de oficina (31) y chilenismo de utilería (32).
+- Los patrones 12 y 13 agregan el carrusel de sinónimos y los rangos que no son rangos.
 - Hay reglas de registro (tú, usted, voseo) y de cortesía. "Junto con saludar" y "quedo atento" no se tratan como restos de chatbot.
 
 ## Pruebas
 
 [tests/casos.md](tests/casos.md) tiene casos para revisar a mano después de cambiar la skill.
+
+## Créditos
+
+- [blader/humanizer](https://github.com/blader/humanizer), de Siqi Chen: el proyecto original, del que adaptamos la estructura y la mayoría de los patrones.
+- [mattc95/Humanizer-es](https://github.com/mattc95/Humanizer-es): de esta otra adaptación al español sacamos ideas para los patrones 12 (carrusel de sinónimos), 13 (rangos que no son rangos), 15 (desafíos con final feliz) y 31 (frases de relleno). La redacción y los ejemplos son nuestros.
 
 ## Licencia
 
